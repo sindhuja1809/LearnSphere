@@ -1,0 +1,15 @@
+
+# Private environment settings
+.env
+backend/.env
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Local database
+backend/learnsphere.db
+
+# Virtual environment
+venv/
+.venv/

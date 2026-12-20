@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LearnSphere | Learn Better, Grow Faster</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="{{ url_for('home') }}" class="logo">LearnSphere</a>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#features">Features</a>
+            <a href="{{ url_for('login') }}">Login</a>
+            <a href="{{ url_for('signup') }}" class="nav-signup">Sign Up</a>
+        </div>
+    </nav>
+
+    <header class="hero" id="home">
+        <div class="hero-content">
+            <p class="hero-tag">YOUR PERSONAL LEARNING SPACE</p>
+            <h1>Learn Better. Grow Faster. Achieve More.</h1>
+            <p>
+                Organise your studies, manage your daily tasks,
+                save your notes and track your learning progress
+                with LearnSphere.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="{{ url_for('signup') }}" class="primary-btn">
+                    Get Started
+                </a>
+                <a href="{{ url_for('login') }}" class="secondary-btn">
+                    Login
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section class="home-section" id="about">
+        <h2>About LearnSphere</h2>
+        <p class="section-intro">
+            LearnSphere is a student productivity platform designed
+            to make learning organised, simple and effective.
+            Keep your study activities together in one place.
+        </p>
+    </section>
+
+    <section class="home-section" id="features">
+        <h2>What You Can Do</h2>
+
+        <div class="home-cards">
+            <div class="feature-card">
+                <h3>Task Management</h3>
+                <p>Add tasks, set priorities and track completed work.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>Study Notes</h3>
+                <p>Save important study notes for future revision.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>Progress Tracking</h3>
+                <p>Understand your learning progress through statistics.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="home-section get-started-section">
+        <h2>Start Your Learning Journey</h2>
+        <p>Create your account and organise your learning with LearnSphere.</p>
+        <a href="{{ url_for('signup') }}" class="primary-btn">
+            Create Your Account
+        </a>
+    </section>
+
+    <footer class="footer">
+        <p>© 2026 LearnSphere. Keep learning, keep growing.</p>
+    </footer>
+
+</body>
+</html>
